@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Qlonaa cashflow</title>
+</head>
+<body>
+<iframe src="https://https://script.google.com/macros/s/AKfycbyqrucSlmh1qHrdPt9cKny00qQgPy5OeW4GT5H0tg0AmIUN1DRcAv5MtSTouTVjK_tm/exec"
+width="100%"
+height="100%"
+allowfullscreen="true"
+style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: none;"></iframe>
+<script>
+window.onload = function() {
+document.querySelector('iframe').requestFullscreen().catch((err) => {
+console.error(`Error attempting to enable full-screen mode: ${err.message}`);
+});
+};
+</script>
+</body>
+</html>
+```[cite: 1]
+
+---
+
+### Catatan Singkat untuk GitHub
+* **Nama file:** Biasanya disimpan sebagai `index.html` jika ingin langsung ditampilkan melalui **GitHub Pages**.
+* **Perilaku *fullscreen*:** Browser modern umumnya memblokir panggilan `requestFullscreen()` otomatis di dalam `window.onload` tanpa interaksi pengguna (seperti klik), sehingga *error* mungkin tetap muncul di *console* saat halaman pertama kali dibuka.
+
+Apakah ada bagian kode yang ingin disesuaikan sebelum diunggah ke repositori?
